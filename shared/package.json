@@ -1,0 +1,13 @@
+{
+  "name": "codelapse-shared",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "types": "./types.ts",
+  "exports": {
+    ".": {
+      "types": "./types.ts",
+      "default": "./types.ts"
+    }
+  }
+}
